@@ -26,8 +26,8 @@ fetch("products.json")
                         </div>
                         <p class="name-product"><a href="#">${product.name}</a></p>
                         <div class="price">
-                            <p><span>${product.price}$</span></p>
-                            <p class="old-price">${product.old_price}$</p>
+                            <p><span>$${product.price}</span></p>
+                            <p class="old-price">$${product.old_price}</p>
                         </div>
                         <div class="icons">
                             <span class="btn-add-cart ${isInCart ? `active` : ``}" data-id="${product.id}">
@@ -44,7 +44,7 @@ fetch("products.json")
     data.forEach(product => {
         if(product.catetory == "electronics") {
             const isInCart = cart.some(cartItem => cartItem.id === product.id)
-            const old_p = product.old_price ? `<p class="old-price">${product.old_price}$</p>` : "";
+            const old_p = product.old_price ? `<p class="old-price">$${product.old_price}</p>` : "";
             const percent_dis = product.old_price ? `<span class="sale-present">${Math.floor((product.old_price - product.price) / product.old_price * 100)}%</span>` : "";
             swiper_electronics.innerHTML += `
                 <div class="swiper-slide product">
@@ -61,7 +61,7 @@ fetch("products.json")
                         </div>
                         <p class="name-product"><a href="#">${product.name}</a></p>
                         <div class="price">
-                            <p><span>${product.price}$</span></p>
+                            <p><span>$${product.price}</span></p>
                             ${old_p}
                         </div>
                         <div class="icons">
@@ -79,7 +79,7 @@ fetch("products.json")
     data.forEach (product => {
         if(product.catetory == "appliances") {
             const isInCart = cart.some(cartItem => cartItem.id === product.id)
-            const old_p = product.old_price ? `<p class="old-price">${product.old_price}$</p>` : "";
+            const old_p = product.old_price ? `<p class="old-price">$${product.old_price}</p>` : "";
             const percent_dis = product.old_price ? `<span class="sale-present">${Math.floor((product.old_price - product.price) / product.old_price * 100)}%</span>` : "";
             swiper_appliances.innerHTML += `
                 <div class="swiper-slide product">
@@ -96,7 +96,7 @@ fetch("products.json")
                         </div>
                         <p class="name-product"><a href="#">${product.name}</a></p>
                         <div class="price">
-                            <p><span>${product.price}$</span></p>
+                            <p><span>$${product.price}</span></p>
                             ${old_p}
                         </div>
                         <div class="icons">
@@ -114,7 +114,7 @@ fetch("products.json")
     data.forEach (product => {
         if(product.catetory == "mobiles") {
             const isInCart = cart.some(cartItem => cartItem.id === product.id)
-            const old_p = product.old_price ? `<p class="old-price">${product.old_price}$</p>` : "";
+            const old_p = product.old_price ? `<p class="old-price">$${product.old_price}</p>` : "";
             const percent_dis = product.old_price ? `<span class="sale-present">${Math.floor((product.old_price - product.price) / product.old_price * 100)}%</span>` : "";
             swiper_mobiles.innerHTML += `
                 <div class="swiper-slide product">
@@ -131,7 +131,7 @@ fetch("products.json")
                         </div>
                         <p class="name-product"><a href="#">${product.name}</a></p>
                         <div class="price">
-                            <p><span>${product.price}$</span></p>
+                            <p><span>$${product.price}</span></p>
                             ${old_p}
                         </div>
                         <div class="icons">

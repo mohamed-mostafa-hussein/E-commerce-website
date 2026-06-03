@@ -51,8 +51,8 @@ function updateCart() {
         <div class="item_cart">
                 <img src="${item.img}" alt="">
                 <div class="content">
-                    <h4>${item.name}}</h4>
-                    <p class="price_cart">${total_price_item}}$</p>
+                    <h4>${item.name}</h4>
+                    <p class="price_cart">$${total_price_item}</p>
                     <div class="quantity_control">
                         <button class="decrease_quan" data-index=${index}>-</button>
                         <span class="quantity">${item.quantity}</span>
@@ -69,7 +69,7 @@ function updateCart() {
     const count_item_cart = document.querySelector(".count_item_cart")
     const count_item_header = document.querySelector(".count-item")
 
-    price_cart_total.innerHTML = `${total_price}$`
+    price_cart_total.innerHTML = `$${total_price}`
     count_item_cart.innerHTML = total_count
     count_item_header.innerHTML = total_count
 
